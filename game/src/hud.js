@@ -63,7 +63,7 @@ export class HudRenderer {
         }
 
         if (flightModel.crashed) {
-            ctx.fillStyle = 'rgba(0, 0, 0, 0.9)';
+            ctx.fillStyle = 'rgba(0, 0, 0, 0.6)';
             ctx.fillRect(0, 0, width, height);
             ctx.fillStyle = '#ff3333';
             ctx.font = 'bold 48px "Courier New", monospace';
@@ -76,7 +76,7 @@ export class HudRenderer {
         }
 
         if (flightModel.landed) {
-            ctx.fillStyle = 'rgba(0, 0, 0, 0.85)';
+            ctx.fillStyle = 'rgba(0, 0, 0, 0.45)';
             ctx.fillRect(0, 0, width, height);
             ctx.fillStyle = '#00ffcc';
             ctx.font = 'bold 48px "Courier New", monospace';

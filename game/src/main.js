@@ -73,9 +73,9 @@ class Game {
                 this.flightModel.throttle = 0.8;
             } else if (shot === 'play') {
                 this.flightModel.x = 0;
-                this.flightModel.y = 90;
-                this.flightModel.z = 3700;
-                this.flightModel.pitch = -0.02;
+                this.flightModel.y = 240;
+                this.flightModel.z = 1200;
+                this.flightModel.pitch = 0.02;
                 this.flightModel.roll = 0.0;
                 this.flightModel.speed = 140;
                 this.flightModel.throttle = 0.85;
